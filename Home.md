@@ -1,1 +1,1 @@
-Welcome to the Neural-for-Real-estate wiki!
+     The Data is Loaded from a CSV file
